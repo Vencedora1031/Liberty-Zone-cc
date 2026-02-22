@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a consultation with Liberty Zone CC. Choose service, date, time and confirm your appointment.">
+  <title>Book Appointment | Liberty Zone CC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+<body>
+  <header class="nav-wrap" id="nav">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Liberty <span>Zone</span> CC</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="book.html" class="active">Book Appointment</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">Book an Appointment</h1>
+        <p class="reveal">Schedule a consultation with our team.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="book-intro reveal">
+          <h2>Schedule a consultation with our team.</h2>
+          <p>Choose your preferred date and time below. You can select the service type, enter your name, phone and email, and confirm your booking. We'll get back to you if needed.</p>
+        </div>
+
+        <!-- Calendly placeholder: replace the src with your actual Calendly embed URL -->
+        <div class="calendly-embed-wrap reveal">
+          <iframe
+            src="https://calendly.com/olivefirstpress/30min?hide_gdpr_banner=1"
+            title="Schedule a consultation with Liberty Zone CC"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p class="text-center reveal" style="margin-top: 1.5rem; color: var(--grey-600); font-size: 0.9rem;">
+          Don't see a suitable time? <a href="contact.html" style="color: var(--mustard); font-weight: 600;">Send us an enquiry</a> or call <a href="tel:+264818439307" style="color: var(--mustard);">+264 81 8439307</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-logo">Liberty <span>Zone</span> CC</div>
+        <p>Professional business consulting and compliance services in Namibia since 2014.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="book.html">Book Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+264818439307">+264 81 8439307</a></li>
+          <li><a href="mailto:libertyzonecc@gmail.com">libertyzonecc@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Liberty Zone CC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/264818439307" class="whatsapp-float" aria-label="Contact on WhatsApp" target="_blank" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
